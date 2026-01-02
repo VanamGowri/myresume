@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanam Gowri | CSE Student</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header-content">
+        <img src="profile.jpeg" alt="Vanam Gowri">
+        <h1>Vanam Gowri</h1>
+        <p class="role">Computer Science Engineering Student</p>
+        <p class="location">India</p>
+        <p class="contact">
+            📧 g79886421@gmail.com | 📞 7671970146
+        </p>
+    </div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">Vanam Gowri</div>
+        <div class="hamburger" id="hamburger">☰</div>
+
+        <div class="nav-menu" id="navMenu">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main class="container">
+
+    <!-- ABOUT -->
+    <section id="about" class="card">
+        <h2>Professional Summary</h2>
+        <p>
+            Motivated <strong>Computer Science Engineering (CSE)</strong> student currently
+            pursuing B.Tech at <strong>KSRM College of Engineering</strong>.
+            Passionate about programming, web development, and problem-solving.
+            Interested in building real-world applicationsand web development.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="card">
+        <h2>Technical Skills</h2>
+        <div class="grid">
+            <div>HTML</div>
+            <div>CSS</div>
+            <div>JavaScript</div>
+            <div>Python</div>
+            <div>C Programming</div>
+            <div>Java</div>
+            <div>SQL</div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="card">
+        <h2>Education</h2>
+        <article>
+            <h3>B.Tech – Computer Science Engineering</h3>
+            <span>KSRM College of Engineering</span>
+            <p>Currently pursuing 3rd Year</p>
+        </article>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="card">
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>QR Code Scanner</strong> – Scan and decode QR codes</li>
+            <li><strong>Online Voting System</strong> – Secure voting platform</li>
+            <li><strong>File Management System</strong> – Organize and manage files</li>
+            <li><strong>Portfolio Website</strong> – Personal resume website</li>
+            <li><strong>Agile Scrum Certification</strong> –  Agile methodology</li>
+        </ul>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="card">
+        <h2>Certifications</h2>
+        <ul>
+            <li>Python Foundation Certification</li>
+            <li>Software Engineering Certification</li>
+            <li>C Programming Certification</li>
+            <li>Java Programming Certification</li>
+        </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2025 Vanam Gowri | Professional Resume Website</p>
+</footer>
+
+<script>
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.getElementById("navMenu");
+
+    hamburger.addEventListener("click", () => {
+        navMenu.classList.toggle("show");
+    });
+</script>
+
+</body>
+</html>
+
